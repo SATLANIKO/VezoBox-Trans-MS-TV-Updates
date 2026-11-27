@@ -1,4 +1,4 @@
-# VezoBox|Trans M&S TV — Application Updates
+# VezoBox | Trans M&S TV — Application Updates
 
 Public update and download repository for the **Android TV / Google TV application**.
 
