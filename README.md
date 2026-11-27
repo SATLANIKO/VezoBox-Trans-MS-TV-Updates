@@ -11,6 +11,6 @@ Public update and download repository for the **Android TV / Google TV applicati
 
 ## Downloads
 
-No TV application installer has been published to this repository yet. Approved APK files will appear under [Releases](https://github.com/SATLANIKO/VezoBox-Translation-TV-Updates/releases).
+No TV application installer has been published to this repository yet. Approved APK files will appear under [Releases](https://github.com/SATLANIKO/VezoBox-Trans-MS-TV-Updates.git)
 
 Creating this repository does not publish a customer release or change the application version.
